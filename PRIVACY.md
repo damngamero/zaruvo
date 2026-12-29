@@ -9,6 +9,8 @@ Zaruvo has no account, no ads and no tracking. We do not collect or receive any 
 |---|---|---|
 | Your city or its approximate position | open-meteo.com | For the weather, unless you switch it off |
 | Your city's approximate position | aladhan.com | Only with the Islamic prayer times addon |
+| The teams you follow, the matches you open and what you type in the team search | sportscore.com | Only with the Sports addon |
+| A request for the NFL season file | GitHub (nflverse) | Only with the Sports addon, when it shows the NFL |
 | Web searches | Google | When you start one |
 | What you box with circle to search | Google | When you press Search or Translate, and only if you chose Google |
 | Files for offline translation | Mozilla | When you choose a language |
