@@ -1,6 +1,6 @@
 # Privacy policy for Zaruvo
 
-Last changed: 29 December 2026
+Last changed: 30 December 2026
 
 Zaruvo has no account, no ads and no tracking. We do not collect or receive any data about you. Your settings, clipboard, notifications, recordings and files stay on your PC unless you send them somewhere yourself.
 
@@ -32,7 +32,7 @@ Files go straight to the device you choose over your own network. They do not pa
 - Circle to search takes a picture of the screen when you open it. QR codes, bar codes and text in it are read on your PC.
 
 ## Deleting your data
-Uninstalling the app removes its settings. Recordings and transcripts stay in the folders EchoNote and Murmur under %LOCALAPPDATA% until you delete them.
+Uninstalling the app removes its settings. EchoNote recordings and transcripts stay on your PC until you delete them. In the Microsoft Store edition they are in the folder EchoNote in your user folder, otherwise in %LOCALAPPDATA%\EchoNote. In the Microsoft Store edition, everything Murmur keeps is removed with the app. Otherwise it stays in %LOCALAPPDATA%\Murmur until you delete it.
 
 ## Contact
 Questions or problems? Open an issue at https://github.com/damngamero/zaruvo/issues. Issues are public, so please leave out personal details.
